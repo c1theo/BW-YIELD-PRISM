@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "BW-YIELD-PRISM: 40-Year Zero-Lookahead US Treasury Yield Curve Forecasting, RW-Anchored Macro-Curve Stacking, Cochrane-Piazzesi Bond Return Predictability, and Adaptive Conformal Central-Bank Fan Charts (1985-2025)"
+message: "If you use this benchmark or codebase, please cite it as below."
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd"
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-26"
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-YIELD-PRISM"
